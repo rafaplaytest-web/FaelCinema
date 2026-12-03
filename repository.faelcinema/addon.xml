@@ -1,0 +1,20 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<addon id="repository.faelcinema"
+       name="Fael Cinema Repository"
+       version="1.0.0"
+       provider-name="Fael">
+    <extension point="xbmc.addon.repository">
+        <dir>
+            <info compressed="true">https://rafaplaytest-web.github.io/FaelCinema/addons.xml</info>
+            <checksum>https://rafaplaytest-web.github.io/FaelCinema/addons.xml.md5</checksum>
+            <datadir zip="true">https://rafaplaytest-web.github.io/FaelCinema/</datadir>
+        </dir>
+    </extension>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="pt_br">Repositório oficial Fael Cinema</summary>
+        <description lang="pt_br">Repositório de instalação e atualização do Fael Cinema para Kodi 21 Omega.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+    </extension>
+</addon>
