@@ -1,1 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<addons>
+    <addon id="repository.faelcinema" name="Fael Cinema Repository" version="1.0.0" provider-name="Fael">
+        <extension point="xbmc.addon.repository">
+            <dir>
+                <info compressed="true">https://rafaplaytest-web.github.io/FaelCinema/addons.xml</info>
+                <checksum>https://rafaplaytest-web.github.io/FaelCinema/addons.xml.md5</checksum>
+                <datadir zip="true">https://rafaplaytest-web.github.io/FaelCinema/</datadir>
+            </dir>
+        </extension>
+        <extension point="xbmc.addon.metadata">
+            <summary lang="pt_br">Repositório oficial Fael Cinema</summary>
+            <description lang="pt_br">Repositório de instalação e atualização do Fael Cinema para Kodi 21 Omega.</description>
+            <platform>all</platform>
+            <license>GPL-3.0-or-later</license>
+        </extension>
+    </addon>
 
+    <addon id="plugin.video.faelcinema" name="Fael Cinema" version="1.1.0" provider-name="Fael">
+        <requires>
+            <import addon="xbmc.python" version="3.0.0"/>
+        </requires>
+        <extension point="xbmc.python.pluginsource" library="default.py">
+            <provides>video</provides>
+        </extension>
+        <extension point="xbmc.service" library="service.py"/>
+        <extension point="xbmc.addon.metadata">
+            <summary lang="pt_br">Fael Cinema — TV ao vivo, filmes e séries</summary>
+            <summary lang="en_gb">Fael Cinema — Live TV, movies and series</summary>
+            <description lang="pt_br">Cliente de IPTV para Kodi 21 Omega. Reproduz listas M3U com guia EPG (XMLTV), navegável pelo controle remoto do Android TV. As listas são configuráveis pelo usuário; o add-on não hospeda nem retransmite conteúdo.</description>
+            <description lang="en_gb">IPTV client for Kodi 21 Omega. Plays M3U playlists with an XMLTV EPG guide. Playlists are user-configurable; the add-on hosts no content.</description>
+            <disclaimer lang="pt_br">Use apenas listas e streams para os quais você tenha autorização.</disclaimer>
+            <platform>all</platform>
+            <license>GPL-3.0-or-later</license>
+            <language>pt_br en_gb</language>
+            <assets>
+                <icon>resources/icon.png</icon>
+                <fanart>resources/fanart.jpg</fanart>
+            </assets>
+        </extension>
+    </addon>
+</addons>
